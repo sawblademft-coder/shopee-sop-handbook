@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蝦皮賣場營運守則與實戰 SOP 手冊</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 側邊導覽列 -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-badge">Shopee SOP</div>
+        <h1>蝦皮賣場營運手冊</h1>
+        <p class="brand-sub">嘟嘟屋課程實戰規則歸檔</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜尋規則、公式、關鍵字..." aria-label="搜尋規則" />
+      </div>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#overview" class="nav-link active" data-section="overview">總覽與長期守則</a>
+        <a href="#sourcing" class="nav-link" data-section="sourcing">01｜選品與定價守則</a>
+        <a href="#listing" class="nav-link" data-section="listing">02｜商品頁與賣場優化</a>
+        <a href="#ads" class="nav-link" data-section="ads">03｜損益與全站廣告</a>
+        <a href="#tools" class="nav-link" data-section="tools">實戰工具｜ROI 試算＆標題檢查</a>
+        <a href="#sop" class="nav-link" data-section="sop">04｜日常與長期 SOP 清單</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn-secondary" id="printBtn">列印 / 匯出 PDF</button>
+      </div>
+    </aside>
+
+    <!-- 主內容區 -->
+    <main class="main-content">
+      <header class="topbar">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
+        <div class="topbar-title">核心原則：站在消費者視角，所有動作回歸毛利與獲利</div>
+        <div class="topbar-tag">零和遊戲財務控管</div>
+      </header>
+
+      <!-- 總覽與長期守則 -->
+      <section id="overview" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">OVERVIEW & LONG-TERM PRINCIPLES</span>
+          <h2>整體運作閉環與長期操作守則</h2>
+        </div>
+
+        <div class="card highlight-card">
+          <h3>整體賣場操作完整邏輯鏈</h3>
+          <div class="flow-chain">
+            <div class="flow-step"><span>1</span>盤點資金與優勢</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>2</span>選品與需求驗證</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>3</span>競爭區間定價與毛利測試</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>4</span>商品頁優化與法規避坑</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>5</span>賣場基礎設定與信任建立</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>6</span>損益表算出可承受廣告占比</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>7</span>全站廣告（給足 AI 學習期）</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step"><span>8</span>每兩週損益表調整營運</div>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card rule-card">
+            <div class="rule-num">01</div>
+            <h4>消費者視角優先</h4>
+            <p>手機版標題只顯示前兩行、圖片每張只看 1–2 秒。不追求文青美感，資訊要直接塞到消費者眼前。</p>
+          </div>
+          <div class="card rule-card">
+            <div class="rule-num">02</div>
+            <h4>拒絕削價競爭</h4>
+            <p>消費者不會永遠只買最便宜。只要售價落在前 1–20 名區間且有利潤就能賣；低價只會吸引高服務成本客群。</p>
+          </div>
+          <div class="card rule-card">
+            <div class="rule-num">03</div>
+            <h4>廣告只是放大器，不是解藥</h4>
+            <p>選品、定價、圖文沒做好前<strong>嚴禁先開廣告</strong>。廣告跑不好先回頭查商品，不盲目調廣告參數。</p>
+          </div>
+          <div class="card rule-card">
+            <div class="rule-num">04</div>
+            <h4>只看週期，不被單日綁架</h4>
+            <p>廣告只看<strong>7 日平均 ROI</strong>，新開給足 <strong>7 天（或 7–10 天）</strong>學習期。所有決策以兩週損益表為準。</p>
+          </div>
+          <div class="card rule-card">
+            <div class="rule-num">05</div>
+            <h4>寧可缺貨，不要囤貨</h4>
+            <p>避免短期爆紅智商稅品把現金流鎖死在倉庫；節慶時效品只做加分，不做主力。</p>
+          </div>
+          <div class="card rule-card">
+            <div class="rule-num">06</div>
+            <h4>合規與在地信任護城河</h4>
+            <p>零醫療療效詞、零最高級用詞、不留實體地址、保健品必保產品責任險，並以台灣出貨＋實拍＋客服電話建立信任。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 選品與定價守則 -->
+      <section id="sourcing" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">MODULE 01</span>
+          <h2>選品與定價守則</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>資金盤點與賣場結構</h3>
+            <ul class="clean-list">
+              <li><strong>健康庫存比例</strong>：想做到月營業額 <code>100 萬</code>，建議庫存約 <code>50 萬</code>。</li>
+              <li><strong>新手放大節奏</strong>：<code>2–3 萬 → 10 萬 → 20 萬</code> 逐步放大，善用自身人力、供貨與專業優勢。</li>
+              <li><strong>商品價格帶比例</strong>：維持 <code>低單價：中單價：高單價 = 7：2：1</code>。</li>
+              <li><strong>新手上架數量</strong>：賣場至少上架 <code>30 個</code> 商品。</li>
+              <li><strong>低單價策略</strong>：越便宜的商品開廣告越好賣、毛利率常較高；先靠低單價累積訂單與賣場綜合分數，再帶動高單價主力品。</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>四大選品來源</h3>
+            <ul class="clean-list">
+              <li><strong>1. 既有商品周邊延伸</strong>：賣水晶→鼠尾草/擦拭布；賣保健品→藥盒；賣包包→擦拭布/收納袋。</li>
+              <li><strong>2. 身邊周遭日用品</strong>：觀察肉眼可見的高毛利低成本小物（如麥克風套、白板筆）。</li>
+              <li><strong>3. 自身興趣＋大眾需求</strong>：參考蝦皮「每日新發現 / 猜你喜歡」。</li>
+              <li><strong>4. 直接跟進對標帳號新品（最快）</strong>：對標大帳號有專人開發，已上架且市場有銷量即可跟進。</li>
+              <li class="note-item">抖音／小紅書爆品：蝦皮前台月銷未破 <code>1,000</code> 勿貿然投入，除非對標帳號已上架。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>需求與價格驗證（上新硬門檻）</h3>
+            <div class="metric-row">
+              <div class="metric-box">
+                <div class="metric-label">市場需求門檻</div>
+                <div class="metric-value">&gt; 1,000</div>
+                <div class="metric-desc">搜尋第 1–10 名（或前 20 名）月銷加總</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">競爭價格區間</div>
+                <div class="metric-value">第 1–20 名</div>
+                <div class="metric-desc">售價落在此區間且有毛利即可賣</div>
+              </div>
+            </div>
+            <ul class="clean-list">
+              <li><strong>進不去價格區間</strong>：多半是採購成本過高，應<strong>更換供應商</strong>，不強行上架。</li>
+              <li><strong>小賣家流量紅利</strong>：蝦皮會分配部分流量給小賣家，大賣家熱賣品一樣可進場競爭。</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>毛利率基準與公式</h3>
+            <div class="formula-box">
+              <div><strong>毛利額</strong> ＝ 售價 － 進貨成本(含運) － 平台手續費 (－ 廣告費)</div>
+              <div><strong>毛利率</strong> ＝ 毛利額 ÷ 商品售價 × 100%</div>
+              <div><strong>稅後淨利</strong> ＝ 毛利額 － 固定成本（管銷建議抓營業額 10%–15%）</div>
+            </div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>貨源／商品類型</th>
+                  <th>建議毛利率</th>
+                  <th>條件與說明</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>大陸進貨商品</td>
+                  <td><strong>45%–58%</strong>（底線 45%）</td>
+                  <td>另一筆記記載 45%–50%</td>
+                </tr>
+                <tr>
+                  <td>台灣現貨拿貨</td>
+                  <td><strong>≥ 38%</strong></td>
+                  <td>需涵蓋固定管銷成本</td>
+                </tr>
+                <tr>
+                  <td>引流款商品</td>
+                  <td><strong>20%–25%</strong></td>
+                  <td>須能帶動購買其他獲利品</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card danger-card">
+          <h3>選品五大絕對地雷（務必避開）</h3>
+          <div class="pill-grid">
+            <span class="danger-pill">短期爆紅／智商稅商品（易囤貨滯銷）</span>
+            <span class="danger-pill">強時效性節慶商品（不可當主力）</span>
+            <span class="danger-pill">體積過大佔倉儲商品</span>
+            <span class="danger-pill">未檢驗強檢品：家電、化妝品、兒童用品、環境用藥</span>
+            <span class="danger-pill">非自家生產的食品</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 商品頁與賣場優化 -->
+      <section id="listing" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">MODULE 02</span>
+          <h2>商品頁與賣場優化守則</h2>
+        </div>
+
+        <div class="card">
+          <h3>高轉換標題公式（反關鍵字堆疊）</h3>
+          <div class="template-bar">
+            <span>[前置促銷 / 優勢]</span> ＋ <span>[差異化賣點 (量化數字)]</span> ＋ <span>[主商品名稱 (核心大字)]</span> ＋ <span>[相關搜尋關鍵字 / 用途]</span>
+          </div>
+          <div class="grid-2">
+            <div>
+              <h4>撰寫細節</h4>
+              <ul class="clean-list">
+                <li><strong>前兩行決定生死</strong>：促銷與差異賣點放最前（手機版只顯示前兩行）。</li>
+                <li><strong>自創小品牌勿放標題開頭</strong>：只有大品牌可放，小品牌 Logo 放首圖右上角。</li>
+                <li><strong>長品名要斷開</strong>：完整品名後空格，接消費者常搜的簡短關鍵字。</li>
+                <li><strong>促銷寫法</strong>：開無包裝才寫免運（筆記分別載 999 / 99 免運，依當期活動為準）；寫「<strong>滿件 95 折</strong>」，<strong>不要寫「兩件 95 折」</strong>。</li>
+                <li><strong>賣點數據化</strong>：寫「3 秒瞬吸」，不用「吸水力強」；可搭保固、SGS、產品責任險、原料斷貨緊迫感。</li>
+              </ul>
+            </div>
+            <div class="warning-box">
+              <h4>⚠️ 標題與內文絕對禁止</h4>
+              <ul class="clean-list">
+                <li><strong>醫療療效詞</strong>：改善、治療、舒緩疲勞等（觸法罰款 <strong>20 萬起</strong>）及前後對比照。</li>
+                <li><strong>最高級用詞</strong>：最便宜、最棒、第一名、絕無僅有（違反公平交易法）。</li>
+                <li><strong>錯別字</strong>：破壞專業度與搜尋精準度。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>首圖（「醜的美」戰鬥型）與 8 張圖規則</h3>
+            <ul class="clean-list">
+              <li><strong>首圖追求高資訊量</strong>：字要夠大，縮圖狀態下仍一眼看懂核心差異化賣點，不追求文青美圖。</li>
+              <li><strong>首圖版面</strong>：右上角放品牌 Logo，其餘放差異化賣點（如「比別人更大片、保護三年」）與物流優惠標籤。</li>
+              <li><strong>8 張內文圖鐵律</strong>：<strong>一張圖只放 1 個重點</strong>（每張僅 1–2 秒停留，資訊過雜會完全沒被看）。</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>內文固定排版與賣場信任細節</h3>
+            <ol class="clean-ol">
+              <li><strong>開場 3 行重點亮點</strong>（「查看更多」折疊前顯示區）</li>
+              <li>使用方式</li>
+              <li>規格參數（<strong>台灣製必標台灣製造；大陸貨勿填產地</strong>）</li>
+              <li>安全注意事項</li>
+              <li>保固 / 產品責任險資訊</li>
+              <li>交叉推薦賣場其他商品</li>
+            </ol>
+            <div class="trust-note">
+              <strong>必備信任資訊</strong>：台灣出貨／現貨、專業客服、退換貨說明、<strong>客服電話</strong>。<br />
+              <strong>絕對禁區</strong>：商品頁與賣場頁<strong>千萬不要留實體地址</strong>（防檢舉）。
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>賣場整體經營設定</h3>
+          <div class="pill-grid">
+            <span class="info-pill">開啟「關注禮」累積粉絲</span>
+            <span class="info-pill">賣場名稱勿過於奇怪中二（防被當詐騙）</span>
+            <span class="info-pill">放真實出貨 / 工作室照片</span>
+            <span class="info-pill">拍接地氣口播實拍影片提升轉換</span>
+            <span class="info-pill">分類清楚方便顧客湊單加購</span>
+            <span class="info-pill">開啟「無包裝」享流量紅利（被拒找 PM）</span>
+            <span class="info-pill">投保產品責任險（年約 2–3 千，保健品必保）</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 損益分析與全站廣告 -->
+      <section id="ads" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">MODULE 03</span>
+          <h2>損益分析與全站廣告守則</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>損益（存利）分析表｜零和遊戲</h3>
+            <p class="muted">每兩週製作一次，是整套營運與調整廣告的唯一依據。</p>
+            <div class="formula-box">
+              <div><strong>可容許廣告占比</strong> ＝ 商品毛利率 － 可接受最低淨毛利率</div>
+              <div><strong>理論保底 ROI</strong> ＝ 1 ÷ 可容許廣告占比</div>
+              <div><strong>廣告占比</strong> ＝ 廣告花費 ÷ 該商品營業額</div>
+            </div>
+            <div class="example-box">
+              <strong>課程範例：</strong><br />
+              • 毛利率 55%，最低淨毛利 48% → 廣告占比上限 <code>7%</code> → 理論 ROI <code>1 ÷ 0.07 ≈ 14.28</code><br />
+              • 毛利率 55%，最低淨毛利 40% → 廣告占比上限 <code>15%</code> → 理論 ROI <code>1 ÷ 0.15 ≈ 6.67</code> → 實務保守設 <code>8</code> 以上
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>全站廣告實戰設定紀律</h3>
+            <ul class="clean-list">
+              <li><strong>單品分開設定手動 ROI</strong>：不要用系統自動推薦值，也不要全站統一設定。</li>
+              <li><strong>保守向上調整</strong>：實務設定高於理論 ROI（留波動緩衝，避免單日崩跌虧損）。</li>
+              <li><strong>給足預算與學習期</strong>：每日預算 <code>200–300 元</code>，開啟後 <strong>連續 7 天（或 7–10 天）不改 ROI 與預算</strong>，讓 AI 完成學習。</li>
+              <li><strong>只看 7 日平均 ROI</strong>：忽略單日起伏。</li>
+              <li><strong>預算調整</strong>：跑不完可拉高預算或測「無上限」；每日提早耗盡且 7 日 ROI 佳可小幅加預算。</li>
+              <li><strong>高單價品同樣適用</strong>：非只有低價品能投全站廣告。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>廣告跑不動／轉換差｜四步除錯順序（禁直接改廣告）</h3>
+          <div class="debug-steps">
+            <div class="debug-step">
+              <div class="step-badge">第一步</div>
+              <h4>價格檢查</h4>
+              <p>售價是否仍在第 1–20 名區間？不在 → 檢討採購成本、調價或換供應商。</p>
+            </div>
+            <div class="debug-step">
+              <div class="step-badge">第二步</div>
+              <h4>市場需求</h4>
+              <p>第 1–10 名月銷加總是否仍 &gt; 1,000？確認市場需求沒有萎縮。</p>
+            </div>
+            <div class="debug-step">
+              <div class="step-badge">第三步</div>
+              <h4>商品頁檢查</h4>
+              <p>標題前兩行賣點與違規字、首圖縮圖清晰度、8 張圖一圖一重點、內文 3 行亮點與信任資訊。</p>
+            </div>
+            <div class="debug-step">
+              <div class="step-badge">第四步</div>
+              <h4>廣告設定檢查</h4>
+              <p>是否未滿 7 天學習期（繼續等）、是否誤開自動 ROI、是否預算過低。全查完仍差才評估下架。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 實戰工具：ROI 試算 & 標題違禁詞檢查 -->
+      <section id="tools" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">INTERACTIVE TOOLS</span>
+          <h2>實戰工具｜ROI 倒推試算 ＆ 標題合規檢查</h2>
+        </div>
+
+        <div class="grid-2">
+          <!-- ROI 試算機 -->
+          <div class="card">
+            <h3>全站廣告 ROI 倒推試算機</h3>
+            <div class="form-grid">
+              <label>
+                <span>商品售價（元）</span>
+                <input type="number" id="calcPrice" value="500" min="1" />
+              </label>
+              <label>
+                <span>進貨成本含運（元）</span>
+                <input type="number" id="calcCost" value="180" min="0" />
+              </label>
+              <label>
+                <span>平台手續費（元）</span>
+                <input type="number" id="calcFee" value="45" min="0" />
+              </label>
+              <label>
+                <span>可接受最低淨毛利率（%）</span>
+                <input type="number" id="calcMinNetMargin" value="40" min="0" max="99" step="0.5" />
+              </label>
+            </div>
+            <div class="calc-results" id="calcResults">
+              <div class="res-item">
+                <span>毛利額</span>
+                <strong id="resGrossProfit">-</strong>
+              </div>
+              <div class="res-item">
+                <span>商品毛利率</span>
+                <strong id="resGrossMargin">-</strong>
+              </div>
+              <div class="res-item">
+                <span>可容許廣告占比上限</span>
+                <strong id="resMaxAdShare">-</strong>
+              </div>
+              <div class="res-item">
+                <span>理論保底 ROI</span>
+                <strong id="resTheoryRoi">-</strong>
+              </div>
+              <div class="res-item highlight">
+                <span>建議保守手動 ROI（約 +20% 緩衝）</span>
+                <strong id="resSafeRoi">-</strong>
+              </div>
+            </div>
+            <p class="calc-hint" id="calcHint"></p>
+          </div>
+
+          <!-- 標題合規與格式檢查 -->
+          <div class="card">
+            <h3>標題模板與違禁詞即時檢查</h3>
+            <label class="full-label">
+              <span>輸入擬定標題（系統即時檢查醫療詞／最高級用詞／常見錯誤）</span>
+              <textarea id="titleInput" rows="4" placeholder="範例：滿件95折｜3秒瞬吸 超細纖維擦拭布 眼鏡布 手機螢幕清潔布"></textarea>
+            </label>
+            <div class="title-stats">
+              <span>字數：<strong id="titleLen">0</strong> 字（手機前兩行約顯示前 24–30 字，請把促銷與差異賣點放最前）</span>
+            </div>
+            <div id="titleCheckOutput" class="check-output"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 日常與長期 SOP 清單 -->
+      <section id="sop" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">MODULE 04</span>
+          <h2>日常與長期營運 SOP 勾選清單</h2>
+        </div>
+
+        <div class="card">
+          <div class="sop-toolbar">
+            <div class="sop-tabs" id="sopTabs">
+              <button type="button" class="tab-btn active" data-tab="launch">新商品上架</button>
+              <button type="button" class="tab-btn" data-tab="daily">每日例行 (15–30分)</button>
+              <button type="button" class="tab-btn" data-tab="biweekly">每兩週損益盤點</button>
+              <button type="button" class="tab-btn" data-tab="monthly">月度／季度檢查</button>
+            </div>
+            <button type="button" class="btn-secondary btn-sm" id="resetChecklistBtn">重置目前清單</button>
+          </div>
+
+          <div class="sop-progress">
+            <div class="progress-text" id="progressText">已完成 0 / 0 項</div>
+            <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          </div>
+
+          <div id="checklistContainer" class="checklist-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

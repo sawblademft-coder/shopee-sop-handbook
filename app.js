@@ -4,13 +4,14 @@ window.SHOPEE_I18N = {
     brandSub: "嘟嘟屋課程實戰規則歸檔",
     searchPlaceholder: "搜尋規則、公式、關鍵字...",
     navOverview: "總覽與長期守則",
-    navSourcing: "01｜選品與定價守則",
-    navListing: "02｜商品頁與賣場優化",
-    navAds: "03｜損益與全站廣告",
-    navTools: "實戰工具｜ROI ＆ 標題檢查",
-    navSop: "04｜日常與長期 SOP 清單",
-    navRulesTable: "05｜逐項操作守則總表",
-    printBtn: "列印 / 匯出 PDF",
+    navSourcing: "01｜選品與定價",
+    navListing: "02｜商品頁與賣場",
+    navAds: "03｜損益與廣告",
+    navTools: "實戰工具",
+    navSop: "04｜SOP 清單",
+    navRulesTable: "05｜守則總表",
+    navSpecTable: "06｜各項具體要求表",
+    printBtnShort: "列印",
     topbarTitle: "站在消費者視角，所有動作回歸毛利與獲利",
     secOverviewTitle: "整體運作閉環與長期操作守則",
     flowTitle: "整體賣場操作完整邏輯鏈",
@@ -302,6 +303,49 @@ window.SHOPEE_I18N = {
         avoid: "使用系統自動 ROI；未滿 7 天學習期就亂調；未優化商品就砸廣告。"
       }
     ],
+    secSpecTableTitle: "照片／文案／賣場／選品／廣告｜具體要求明細表",
+    specFilterAll: "全部明細",
+    specFilterPhoto: "首圖與 8 張圖",
+    specFilterTitle: "商品標題",
+    specFilterCopy: "商品文案內文",
+    specFilterStore: "影片與賣場",
+    specFilterOps: "選品／價格／廣告",
+    thSpecCat: "分類",
+    thSpecPoint: "具體項目",
+    thSpecReq: "明確執行要求",
+    thSpecLimit: "數值 / 範例 / 禁止",
+    specMatrix: [
+      { cat: "photo", category: "商品首圖", point: "風格定位", req: "「醜的美」戰鬥型風格，追求資訊滿載、影響點擊率與轉換率。", limit: "不追求文青美圖" },
+      { cat: "photo", category: "商品首圖", point: "字體大小", req: "字一定要夠大，確保手機縮圖狀態下仍看得懂重點賣點。", limit: "縮圖秒看懂" },
+      { cat: "photo", category: "商品首圖", point: "賣點與標籤", req: "直接打出核心差異化賣點，並放上物流優惠標籤。", limit: "例：「比別人更大片」、「保護三年」" },
+      { cat: "photo", category: "商品首圖", point: "Logo 位置", req: "品牌 Logo 統一擺放在首圖固定角落。", limit: "首圖右上角" },
+      { cat: "photo", category: "內文 8 張圖", point: "張數與單圖原則", req: "準備 8 張商品圖，一張圖只放 1 個重點。", limit: "共 8 張；消費者每張只看 1–2 秒" },
+      { cat: "photo", category: "內文 8 張圖", point: "圖片禁忌", req: "禁止放容易觸法或誤導的對比圖片。", limit: "禁放前後對比照" },
+      { cat: "title", category: "商品標題", point: "固定模板順序", req: "前置促銷／優勢 → 差異化賣點 → 主商品名稱 → 其他相關關鍵字／用途。", limit: "反傳統關鍵字堆疊" },
+      { cat: "title", category: "商品標題", point: "前兩行黃金區", req: "最重要的促銷與差異賣點放最前面，後方關鍵字給演算法抓取。", limit: "手機版只顯示前兩行" },
+      { cat: "title", category: "商品標題", point: "品牌擺放", req: "只有知名大品牌放標題開頭；自創小品牌不要擠進標題開頭。", limit: "小品牌 Logo 放首圖右上角" },
+      { cat: "title", category: "商品標題", point: "長品名斷開", req: "長的完整品名後方加空格，接上消費者實際會搜的簡短關鍵字。", limit: "利於演算法抓取" },
+      { cat: "title", category: "商品標題", point: "賣點數據化", req: "用具體量化數字取代抽象形容詞，讓消費者更有感。", limit: "寫「3 秒瞬吸」，不寫「吸水力強」" },
+      { cat: "title", category: "商品標題", point: "促銷字眼", req: "開無包裝才寫免運；折扣寫「滿件 95 折」，製造溫和誘因。", limit: "免運 999／99 依活動；禁止「兩件 95 折」" },
+      { cat: "title", category: "商品標題", point: "信任與緊迫感", req: "可放保固年限、SGS 檢驗、產品責任險（如 2000 萬）與時事斷貨緊迫感。", limit: "例：「原料即將斷貨」" },
+      { cat: "title", category: "商品標題", point: "禁用詞紅線", req: "嚴禁醫療療效詞、最高級用詞與錯別字。", limit: "醫療詞罰 20 萬起；禁「最、第一名、絕無僅有」" },
+      { cat: "copy", category: "商品文案", point: "開場 3 行亮點", req: "內文最前面先寫 3 行吸睛亮點（摺疊前可見區域）。", limit: "「查看更多」之前顯示的 3 行" },
+      { cat: "copy", category: "商品文案", point: "固定 6 段順序", req: "3 行開場亮點 → 使用方式 → 規格參數 → 安全注意 → 保固／保險 → 交叉推薦。", limit: "嚴格照順序排版" },
+      { cat: "copy", category: "商品文案", point: "必寫信任資訊", req: "寫明台灣出貨／現貨、專業客服、退換貨說明，並放上客服電話。", limit: "消除跨境假賣家疑慮" },
+      { cat: "copy", category: "商品文案", point: "產地標示", req: "台灣製造一定要清楚標示；大陸進貨商品不要寫產地。", limit: "台製標「台灣製造」；陸貨隱藏" },
+      { cat: "copy", category: "商品文案", point: "文案禁區", req: "賣場頁與商品頁都不可留實體地址，亦禁醫療詞與最高級。", limit: "嚴禁留實體地址（防檢舉）" },
+      { cat: "store", category: "商品影片", point: "影片風格", req: "拍攝口播接地氣的實拍內容，貼近真實使用情境。", limit: "提升轉換率" },
+      { cat: "store", category: "賣場設定", point: "真實照片與名稱", req: "放真實出貨／工作室照片；賣場名稱取正常好記。", limit: "勿取奇怪中二名稱（防當詐騙）" },
+      { cat: "store", category: "賣場設定", point: "基礎功能與分類", req: "務必開啟關注禮累積粉絲，賣場分類清楚方便顧客湊單加購。", limit: "配合 7:2:1 結構" },
+      { cat: "store", category: "賣場設定", point: "無包裝設定", req: "有條件一定要打開拿流量紅利，標題才可寫免運。", limit: "被拒絕可找平台 PM 問原因" },
+      { cat: "store", category: "賣場設定", point: "產品責任險", req: "投保產品責任險保全賣場，販售保健品務必持續投保。", limit: "年費約 2,000–3,000 元；定期查效期" },
+      { cat: "ops", category: "選品與定價", point: "結構與品項數", req: "維持低：中：高單價比例，先用低單價累積訂單與綜合分數。", limit: "7：2：1；新手至少上架 30 個品" },
+      { cat: "ops", category: "選品與定價", point: "庫存與資金", req: "依資金規模逐步放大，奉行「寧可缺貨，不要囤貨」。", limit: "月營收 100 萬配 50 萬庫存；新手 2–3 萬起" },
+      { cat: "ops", category: "選品與定價", point: "需求與價格帶", req: "驗證月銷與價格區間；進不去區間就換供應商，不打削價戰。", limit: "前 1–10 名月銷 > 1,000；第 1–20 名價格帶" },
+      { cat: "ops", category: "選品與定價", point: "毛利率基準", req: "依貨源與角色設定毛利底線，管銷抓營業額 10%–15%。", limit: "大陸 45%–58%（底線45%）；台灣 ≥38%；引流 20%–25%" },
+      { cat: "ops", category: "選品與定價", point: "選品五大避雷", req: "避開短期爆紅、節慶主力、過大佔倉、未檢強檢品、非自產食品。", limit: "強檢：家電／化妝品／兒童／環境用藥" },
+      { cat: "ops", category: "損益與廣告", point: "全站廣告紀律", req: "頁面與損益表完成後才開；手動 ROI 保守上調；看 7 日平均；兩週盤損益。", limit: "日預算 200–300 元；7–10 天不調參數" }
+    ],
     sopData: {
       launch: [
         { group: "1. 選品與市場驗證", items: [
@@ -377,14 +421,15 @@ window.SHOPEE_I18N = {
     brandTitle: "Shopee Store SOP Handbook",
     brandSub: "DuduWu Course Rules & Operations",
     searchPlaceholder: "Search rules, formulas, keywords...",
-    navOverview: "Overview & Core Principles",
+    navOverview: "Overview & Principles",
     navSourcing: "01 | Sourcing & Pricing",
-    navListing: "02 | Listing & Store Setup",
-    navAds: "03 | P&L & Site-Wide Ads",
-    navTools: "Tools | ROI & Title Check",
-    navSop: "04 | Daily & Long-Term SOP",
-    navRulesTable: "05 | Item-by-Item Rules Table",
-    printBtn: "Print / Export PDF",
+    navListing: "02 | Listing & Store",
+    navAds: "03 | P&L & Ads",
+    navTools: "Tools",
+    navSop: "04 | SOP Checklist",
+    navRulesTable: "05 | Rules Matrix",
+    navSpecTable: "06 | Detailed Specs",
+    printBtnShort: "Print",
     topbarTitle: "Consumer-first mindset; every action returns to margin & profit",
     secOverviewTitle: "End-to-End Loop & Long-Term Operating Rules",
     flowTitle: "Complete Store Operation Loop",
@@ -676,6 +721,49 @@ window.SHOPEE_I18N = {
         avoid: "System Auto ROI; tweaking during 7-day learning; burning ads on unoptimized listings."
       }
     ],
+    secSpecTableTitle: "Detailed Requirements Matrix (Photos / Copy / Store / Ops)",
+    specFilterAll: "All Specs",
+    specFilterPhoto: "Main & 8 Images",
+    specFilterTitle: "Product Title",
+    specFilterCopy: "Description Copy",
+    specFilterStore: "Video & Store",
+    specFilterOps: "Sourcing / Price / Ads",
+    thSpecCat: "Category",
+    thSpecPoint: "Specific Item",
+    thSpecReq: "Explicit Requirement",
+    thSpecLimit: "Numbers / Examples / Avoid",
+    specMatrix: [
+      { cat: "photo", category: "Main Image", point: "Visual Style", req: "High-density combat layout focused on CTR & conversion, not artsy aesthetics.", limit: "No minimalist art style" },
+      { cat: "photo", category: "Main Image", point: "Font Size", req: "Use large text readable even in mobile thumbnail view.", limit: "Instant readability in thumbnail" },
+      { cat: "photo", category: "Main Image", point: "Callouts & Badges", req: "Put core differentiators and shipping promo badges directly on image.", limit: "e.g., Larger size / 3-yr protection" },
+      { cat: "photo", category: "Main Image", point: "Logo Placement", req: "Place your brand logo consistently in one fixed corner.", limit: "Top-right corner of main image" },
+      { cat: "photo", category: "8 Gallery Images", point: "Count & Focus", req: "Prepare 8 gallery images; strictly one key point per image.", limit: "8 images; shoppers spend 1–2s each" },
+      { cat: "photo", category: "8 Gallery Images", point: "Image Taboo", req: "Do not use misleading or non-compliant comparison visuals.", limit: "No before/after comparison photos" },
+      { cat: "title", category: "Product Title", point: "Fixed Formula", req: "Promo/Edge → Quantified Differentiator → Core Keyword → Related Terms.", limit: "No legacy keyword stuffing" },
+      { cat: "title", category: "Product Title", point: "First 2 Lines", req: "Put promos & differentiators upfront; leave trailing keywords for algorithm.", limit: "Mobile shows first 2 lines only" },
+      { cat: "title", category: "Product Title", point: "Brand Rule", req: "Only famous brands lead the title; keep indie brand names out of title start.", limit: "Put indie logo at main image top-right" },
+      { cat: "title", category: "Product Title", point: "Spacing", req: "Add spaces after long product names followed by short search terms.", limit: "Improves search matching" },
+      { cat: "title", category: "Product Title", point: "Quantified Proof", req: "Replace vague adjectives with concrete numbers.", limit: "Use '3-sec dry', not 'absorbent'" },
+      { cat: "title", category: "Product Title", point: "Promo Wording", req: "Advertise free shipping only with Eco-Packaging; use Multi-item 5% off.", limit: "No '2-item 5% off' (causes hesitation)" },
+      { cat: "title", category: "Product Title", point: "Trust & Urgency", req: "Include warranty, SGS, liability insurance (20M), or stock urgency.", limit: "e.g., Raw material running out" },
+      { cat: "title", category: "Product Title", point: "Prohibited Words", req: "Zero medical claims, superlatives, or typos.", limit: "Medical fines 200K+ TWD; no #1/cheapest" },
+      { cat: "copy", category: "Description", point: "Top 3 Lines", req: "Write 3 punchy highlight lines at the very top before the fold.", limit: "Visible before 'See More'" },
+      { cat: "copy", category: "Description", point: "6-Part Sequence", req: "Top 3 lines → Usage → Specs → Safety → Warranty/Insurance → Cross-sell.", limit: "Follow fixed order strictly" },
+      { cat: "copy", category: "Description", point: "Trust Signals", req: "State TW stock/shipping, pro support, return policy, and service phone.", limit: "Builds local seller trust" },
+      { cat: "copy", category: "Description", point: "Origin Labeling", req: "Always label Made in Taiwan for TW goods; omit origin for CN imports.", limit: "Label TW; hide CN origin" },
+      { cat: "copy", category: "Description", point: "Copy Taboo", req: "Never put a physical street address on product or store pages.", limit: "No street address (report risk)" },
+      { cat: "store", category: "Video", point: "Video Style", req: "Shoot down-to-earth spoken real-use demo videos.", limit: "Lifts conversion rate" },
+      { cat: "store", category: "Store Setup", point: "Photos & Name", req: "Show real packing/studio photos; pick a normal, trustworthy store name.", limit: "Avoid weird/edgy names" },
+      { cat: "store", category: "Store Setup", point: "Features & Menu", req: "Enable Follow Prize and keep categories clear for bundling.", limit: "Supports 7:2:1 mix" },
+      { cat: "store", category: "Store Setup", point: "Eco-Packaging", req: "Enable Eco-Packaging for traffic boost and free-shipping title tag.", limit: "Contact PM if rejected" },
+      { cat: "store", category: "Store Setup", point: "Liability Insurance", req: "Buy Product Liability Insurance; mandatory for health supplements.", limit: "~2–3K/yr; track expiration" },
+      { cat: "ops", category: "Sourcing & Price", point: "Mix & SKU Count", req: "Use low-ticket SKUs to build store score and lift high-ticket items.", limit: "7:2:1 mix; ≥ 30 SKUs for new stores" },
+      { cat: "ops", category: "Sourcing & Price", point: "Capital & Stock", req: "Scale gradually and prioritize cash flow.", limit: "1M rev ≈ 500K stock; Out-of-Stock > Overstock" },
+      { cat: "ops", category: "Sourcing & Price", point: "Demand & Band", req: "Verify Top 1–10 monthly sales and Top 1–20 price band; switch supplier if too costly.", limit: "Sales > 1,000; no price wars" },
+      { cat: "ops", category: "Sourcing & Price", point: "Margin Floors", req: "Cover fixed overhead (10%–15% of revenue) with proper margin floors.", limit: "CN 45–58%; TW ≥38%; Driver 20–25%" },
+      { cat: "ops", category: "Sourcing & Price", point: "5 Pitfalls", req: "Avoid viral gimmicks, seasonal main SKUs, bulky, uncertified restricted, 3rd-party food.", limit: "Restricted: appliances, cosmetics, kids, pest" },
+      { cat: "ops", category: "P&L & Ads", point: "Ad Discipline", req: "Launch after listing & P&L math; manual ROI buffered higher; 7-day avg; bi-weekly P&L.", limit: "200–300/day; 7–10 days untouched" }
+    ],
     sopData: {
       launch: [
         { group: "1. Sourcing & Validation", items: [
@@ -764,28 +852,21 @@ let currentTheme = ["light", "dark", "auto"].includes(urlParams.get("theme"))
   : "auto";
 let currentTab = "launch";
 
-const sidebar = document.getElementById("sidebar");
-const sidebarBackdrop = document.getElementById("sidebarBackdrop");
+const navMenu = document.getElementById("navMenu");
 const menuToggle = document.getElementById("menuToggle");
-const sidebarClose = document.getElementById("sidebarClose");
 const navLinks = document.querySelectorAll(".nav-link");
 const langToggle = document.getElementById("langToggle");
 const themeToggle = document.getElementById("themeToggle");
 
-function setSidebarOpen(open) {
-  sidebar.classList.toggle("open", open);
-  sidebarBackdrop.classList.toggle("open", open);
-}
-
-menuToggle.addEventListener("click", () => setSidebarOpen(true));
-sidebarClose.addEventListener("click", () => setSidebarOpen(false));
-sidebarBackdrop.addEventListener("click", () => setSidebarOpen(false));
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("open");
+});
 
 navLinks.forEach((link) => {
   link.addEventListener("click", () => {
     navLinks.forEach((l) => l.classList.remove("active"));
     link.classList.add("active");
-    setSidebarOpen(false);
+    navMenu.classList.remove("open");
   });
 });
 
@@ -852,6 +933,7 @@ function renderStaticAndI18n() {
   checkTitle();
   renderChecklist();
   renderRulesMatrix();
+  renderSpecMatrix();
   applySearchFilter();
 }
 
@@ -1007,6 +1089,38 @@ rulesFilterTabs.forEach((btn) => {
     btn.classList.add("active");
     currentRulesFilter = btn.dataset.filter;
     renderRulesMatrix();
+  });
+});
+
+const specFilterTabs = document.querySelectorAll("#specFilterTabs .tab-btn");
+let currentSpecFilter = "all";
+
+function renderSpecMatrix() {
+  const t = window.SHOPEE_I18N[currentLang];
+  const tbody = document.getElementById("specMatrixBody");
+  if (!tbody) return;
+  const rows = t.specMatrix.filter(
+    (r) => currentSpecFilter === "all" || r.cat === currentSpecFilter
+  );
+  tbody.innerHTML = rows
+    .map(
+      (r) => `
+      <tr>
+        <td data-label="${t.thSpecCat}">${r.category}</td>
+        <td data-label="${t.thSpecPoint}"><strong>${r.point}</strong></td>
+        <td data-label="${t.thSpecReq}">${r.req}</td>
+        <td data-label="${t.thSpecLimit}">${r.limit}</td>
+      </tr>`
+    )
+    .join("");
+}
+
+specFilterTabs.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    specFilterTabs.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentSpecFilter = btn.dataset.filter;
+    renderSpecMatrix();
   });
 });
 

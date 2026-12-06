@@ -7,57 +7,53 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
-
-  <div class="app-shell">
-    <!-- 側邊導覽列 -->
-    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
-      <div class="sidebar-top">
-        <div class="brand">
-          <div class="brand-badge">Shopee SOP</div>
-          <h1 data-i18n="brandTitle">蝦皮賣場營運手冊</h1>
-          <p class="brand-sub" data-i18n="brandSub">嘟嘟屋課程實戰規則歸檔</p>
+  <!-- 頂部固定導覽列（不隨頁面滑動消失） -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="header-top-row">
+        <div class="brand-row">
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+          <div class="brand">
+            <span class="brand-badge">Shopee SOP</span>
+            <h1 data-i18n="brandTitle">蝦皮賣場營運手冊</h1>
+          </div>
         </div>
-        <button type="button" class="sidebar-close" id="sidebarClose" aria-label="Close menu">✕</button>
-      </div>
 
-      <div class="search-box">
-        <input
-          type="search"
-          id="searchInput"
-          data-i18n-placeholder="searchPlaceholder"
-          placeholder="搜尋規則、公式、關鍵字..."
-          aria-label="搜尋規則"
-        />
-      </div>
-
-      <nav class="nav-menu" id="navMenu">
-        <a href="#overview" class="nav-link active" data-section="overview" data-i18n="navOverview">總覽與長期守則</a>
-        <a href="#sourcing" class="nav-link" data-section="sourcing" data-i18n="navSourcing">01｜選品與定價守則</a>
-        <a href="#listing" class="nav-link" data-section="listing" data-i18n="navListing">02｜商品頁與賣場優化</a>
-        <a href="#ads" class="nav-link" data-section="ads" data-i18n="navAds">03｜損益與全站廣告</a>
-        <a href="#tools" class="nav-link" data-section="tools" data-i18n="navTools">實戰工具｜ROI ＆ 標題檢查</a>
-        <a href="#sop" class="nav-link" data-section="sop" data-i18n="navSop">04｜日常與長期 SOP 清單</a>
-        <a href="#rules-table" class="nav-link" data-section="rules-table" data-i18n="navRulesTable">05｜逐項操作守則總表</a>
-      </nav>
-
-      <div class="sidebar-footer">
-        <button type="button" class="btn-secondary" id="printBtn" data-i18n="printBtn">列印 / 匯出 PDF</button>
-      </div>
-    </aside>
-
-    <!-- 主內容區 -->
-    <main class="main-content">
-      <header class="topbar">
-        <div class="topbar-left">
-          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-          <span class="topbar-title" data-i18n="topbarTitle">站在消費者視角，所有動作回歸毛利與獲利</span>
-        </div>
-        <div class="topbar-actions">
+        <div class="header-controls">
+          <div class="search-box">
+            <input
+              type="search"
+              id="searchInput"
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="搜尋規則、公式、關鍵字..."
+              aria-label="搜尋規則"
+            />
+          </div>
           <button type="button" class="ctrl-btn" id="langToggle" aria-label="Switch language">EN</button>
           <button type="button" class="ctrl-btn" id="themeToggle" aria-label="Switch theme">🌙</button>
+          <button type="button" class="ctrl-btn print-btn-top" id="printBtn" data-i18n="printBtnShort">列印</button>
         </div>
-      </header>
+      </div>
+
+      <nav class="top-nav" id="navMenu" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link active" data-section="overview" data-i18n="navOverview">總覽與長期守則</a>
+        <a href="#sourcing" class="nav-link" data-section="sourcing" data-i18n="navSourcing">01｜選品與定價</a>
+        <a href="#listing" class="nav-link" data-section="listing" data-i18n="navListing">02｜商品頁與賣場</a>
+        <a href="#ads" class="nav-link" data-section="ads" data-i18n="navAds">03｜損益與廣告</a>
+        <a href="#tools" class="nav-link" data-section="tools" data-i18n="navTools">實戰工具</a>
+        <a href="#sop" class="nav-link" data-section="sop" data-i18n="navSop">04｜SOP 清單</a>
+        <a href="#rules-table" class="nav-link" data-section="rules-table" data-i18n="navRulesTable">05｜守則總表</a>
+        <a href="#spec-table" class="nav-link" data-section="spec-table" data-i18n="navSpecTable">06｜各項具體要求表</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-container">
+    <main class="main-content">
+      <div class="subtitle-banner">
+        <span data-i18n="topbarTitle">站在消費者視角，所有動作回歸毛利與獲利</span>
+        <span class="brand-sub-pill" data-i18n="brandSub">嘟嘟屋課程實戰規則歸檔</span>
+      </div>
 
       <!-- 總覽與長期守則 -->
       <section id="overview" class="content-section">
@@ -250,6 +246,40 @@
                 </tr>
               </thead>
               <tbody id="rulesMatrixBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 照片／文案／各項具體要求明細表 -->
+      <section id="spec-table" class="content-section">
+        <div class="section-header">
+          <span class="eyebrow">MODULE 06</span>
+          <h2 data-i18n="secSpecTableTitle">照片／文案／賣場／選品／廣告｜具體要求明細表</h2>
+        </div>
+
+        <div class="card">
+          <div class="sop-toolbar">
+            <div class="sop-tabs" id="specFilterTabs">
+              <button type="button" class="tab-btn active" data-filter="all" data-i18n="specFilterAll">全部明細</button>
+              <button type="button" class="tab-btn" data-filter="photo" data-i18n="specFilterPhoto">首圖與 8 張圖</button>
+              <button type="button" class="tab-btn" data-filter="title" data-i18n="specFilterTitle">商品標題</button>
+              <button type="button" class="tab-btn" data-filter="copy" data-i18n="specFilterCopy">商品文案內文</button>
+              <button type="button" class="tab-btn" data-filter="store" data-i18n="specFilterStore">影片與賣場</button>
+              <button type="button" class="tab-btn" data-filter="ops" data-i18n="specFilterOps">選品／價格／廣告</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table rules-matrix" id="specMatrixTable">
+              <thead>
+                <tr>
+                  <th data-i18n="thSpecCat">分類</th>
+                  <th data-i18n="thSpecPoint">具體項目</th>
+                  <th data-i18n="thSpecReq">明確執行要求</th>
+                  <th data-i18n="thSpecLimit">數值 / 範例 / 禁止</th>
+                </tr>
+              </thead>
+              <tbody id="specMatrixBody"></tbody>
             </table>
           </div>
         </div>
